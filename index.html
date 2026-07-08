@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music-Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <section class="main">
+        <div class="container-box">
+            <div class="music">
+                <!-- music player -->
+                <div class="music">
+                    <!-- header -->
+                    <div class="header">
+                        <i class="fa-solid fa-music"></i>
+                        <h1>Now Playing</h1>
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                    <!-- song details -->
+                    <div class="details">
+                        <img src="images/image4.jpg" alt="" class="track-image">
+                        <p class="title">Song Title</p>
+                        <p class="artist">Artist Name</p>
+                    </div>
+                    <!-- player controls -->
+                    <div class="controls">
+                        <div class="song-timer">
+                            <span class="current-time">00:00</span>
+                            <span class="duration-time">04:12</span>
+                        </div>
+                        <!-- duration -->
+                        <div class="duration">
+                            <input type="range" class="duration-slider" min="0" max="100" value="0">
+                        </div>
+                        <!-- buttons -->
+                        <div class="button">
+                            <button class="prev">
+                                <i class="fas fa-step-backward"></i>
+                            </button>
+                            <button class="play">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <button class="next">
+                                <i class="fas fa-step-forward"></i>
+                            </button>
+                        </div>
+                        <!-- autoplay -->
+                        <button class="play-all">
+                            Play All <i class="fa-solid fa-arrows-spin"></i>
+                        </button>
+                        <!-- volume -->
+                        <div class="volume">
+                            <p id="show-volume">50</p>
+                            <i class="fas fa-volume-up" id="volume-icon"></i>
+                            <input type="range" id="volume" min="0" max="100" value="50">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- playlist -->
+            <div class="music-playlist">
+                <div class="header playlist-header">
+                    <i class="fa-solid fa-music"></i>
+                    <h2>playlist</h2>
+                    <i class="fa-solid fa-times"></i>
+                </div>
+                <!-- playlist item -->
+                 <div class="playlist-div">
+                    <div class="playlist">
+                        <span class="song-index">1</span>
+                        <p class="single-song">Song One</p>
+                    </div>
+                 </div>
+            </div>
+
+        </div>
+        </div>
+    </section>
+    <audio id="audio"></audio>
+    <script src="music.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
